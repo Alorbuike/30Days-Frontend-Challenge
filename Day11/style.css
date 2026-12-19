@@ -1,0 +1,20 @@
+h1 {
+    color:blue;
+}
+.heading {
+    color: green !important;
+
+}
+
+.heading{
+    color: yellow;
+}
+
+#title{
+    color: red;
+}
+body{
+    color: powderblue;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 2px solid black;
+}
