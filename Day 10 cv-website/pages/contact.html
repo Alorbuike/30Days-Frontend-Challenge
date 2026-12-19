@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact information for Alor Buike">
+    <title>Alor Buike | Contact</title>
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../Day 10 cv-website/CSS/style.css">
+</head>
+<body>
+    <header>
+        <h1 id="main-title">Alor Buike</h1>
+        <p>Contact Information</p>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="education.html">Education & Experience</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="../index.html#skills">Skills</a></li>
+                <li><a href="https://github.com/alorbuike" target="_blank" rel="noopener noreferrer">GitHub</a></li>    
+        </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Contact Me</h2>
+            <p>fill out the form below to get in touch with me. I look forward to hearing from you!</p>
+            <form action="#" method="post">
+                <p>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </p>
+                <p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="subject">Subject:</label>
+                    <select id="subject" name="subject">
+                        <option value="">--Please choose--</option>
+                        <option value="job">Job Opportunity</option>
+                        <option value="collaboration">Collaboration</option>
+                        <option value="question">General Question</option>
+                        <option value="other">Other</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="6" cols="50" required></textarea>
+                </p>
+                <p>
+                    <button type="submit">Send Message</button>
+                </p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Alor Buike. All rights reserved. Built as a learning project.</p>
+    </footer>
+</body>
+</html>
